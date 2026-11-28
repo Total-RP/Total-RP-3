@@ -2,6 +2,22 @@
 -- SPDX-License-Identifier: Apache-2.0
 
 local CHANGELOG_TEXT = [[
+# Changelog version 3.5.6
+
+## Changed
+
+- When titles + names are too long, titles are now removed first before cropping the rest of the name, rather than cropping the surname first.
+  - This can be restored to the previous behaviour in the tooltip, chat and nameplates settings.
+- Tooltips will no longer display the in-game title + name (and incorrectly the first name only in Forever) if the full title is left empty.
+
+## Fixed
+
+- Fixed a Lua error when using the previous version while still being in the xtensionxtooltip2 chat channel.
+- Added safeguard to prevent profiles with invalid profile IDs from working.
+  - If you imported your profile from an external website and another player's profile was being attached to your character, updating will fix the profile ID to a valid one and resolve the issue.
+  - Keep in mind that we do not support third-party editors as we don't control what they do, and they can cause issues with the addon itself, as seen in this case.
+- Fixed incremental names when importing profiles from chat links.
+
 # Changelog version 3.5.5
 
 ## Added
