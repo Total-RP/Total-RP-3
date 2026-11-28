@@ -486,7 +486,8 @@ TRP3_API.flyway.patches["26"] = function()
 
 	if TRP3_Profiles then
 		for profileID, profile in pairs(TRP3_Profiles) do
-			if Utils.str.checkProfileID(profileID, true) == false then
+			local isOnlyTRP = true;
+			if not Utils.str.checkProfileID(profileID, isOnlyTRP) then
 				local newProfileID = Utils.str.id();
 				TRP3_Profiles[newProfileID] = profile;
 				TRP3_Profiles[profileID] = nil;
