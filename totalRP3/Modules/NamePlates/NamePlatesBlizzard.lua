@@ -41,7 +41,8 @@ local function GetTitleFittingNameText(widget, displayInfo)
 	local fullText = PrependRoleplayStatus(displayInfo.nameUncropped, displayInfo);
 	CallUnhookedMethod(widget, "SetText", fullText);
 
-	if widget:IsTruncated() then
+	local nameplateTruncated = widget:IsTruncated();
+	if canaccessvalue(nameplateTruncated) and nameplateTruncated then
 		return PrependRoleplayStatus(displayInfo.nameWithoutTitle, displayInfo);
 	else
 		return fullText;
