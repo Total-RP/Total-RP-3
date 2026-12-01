@@ -546,7 +546,7 @@ function TRP3_NamePlates:GetUnitDisplayInfo(unitToken)
 		displayInfo = nil;  -- Customizations disabled for this unit.
 	elseif unitType == AddOn_TotalRP3.Enums.UNIT_TYPE.CHARACTER then
 		displayInfo = GetCharacterUnitDisplayInfo(unitToken, characterID);
-	elseif unitType == AddOn_TotalRP3.Enums.UNIT_TYPE.PET then
+	elseif unitType == AddOn_TotalRP3.Enums.UNIT_TYPE.PET or unitType == AddOn_TotalRP3.Enums.UNIT_TYPE.BATTLE_PET then
 		displayInfo = GetCompanionUnitDisplayInfo(unitToken, characterID);
 	elseif unitType == AddOn_TotalRP3.Enums.UNIT_TYPE.NPC then
 		displayInfo = GetNonPlayableUnitDisplayInfo(unitToken);

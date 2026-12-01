@@ -60,7 +60,7 @@ function TRP3_NamePlatesUtil.GetUnitCharacterID(unitToken)
 
 	if unitType == AddOn_TotalRP3.Enums.UNIT_TYPE.CHARACTER then
 		characterID = TRP3_API.utils.str.getUnitID(unitToken);
-	elseif unitType == AddOn_TotalRP3.Enums.UNIT_TYPE.PET then
+	elseif unitType == AddOn_TotalRP3.Enums.UNIT_TYPE.PET or unitType == AddOn_TotalRP3.Enums.UNIT_TYPE.BATTLE_PET then
 		characterID = TRP3_API.ui.misc.getCompanionFullID(unitToken, unitType);
 	end
 
