@@ -1603,7 +1603,7 @@ If you wish to report %s's profile and you cannot target them you will need to o
 	CO_TOOLBAR_VISIBILITY_HELP = "Configures the conditions under which the toolbar should be shown.|n|nThe visibility of the toolbar can be forcefully toggled by running the |cnGREEN_FONT_COLOR:/trp3 switch toolbar|r slash command or by right-clicking the minimap button.",
 	CO_TOOLBAR_VISIBILITY_1 = "Always show",
 	CO_TOOLBAR_VISIBILITY_2 = "Only show in-character",
-	CO_TOOLBAR_VISIBILITY_3 = "Always hidden",
+	CO_TOOLBAR_VISIBILITY_3 = "Only show out of combat",
 
 	NAMEPLATES_CONFIG_CUSTOMIZE_GUILD = "Show custom guild names",
 	NAMEPLATES_CONFIG_CUSTOMIZE_GUILD_HELP = "If checked, show custom guild names on nameplates that support them.",

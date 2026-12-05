@@ -449,7 +449,6 @@ Status possíveis:
 	["CO_TOOLBAR_VISIBILITY"] = "Condição de exibição",
 	["CO_TOOLBAR_VISIBILITY_1"] = "Sempre mostrar",
 	["CO_TOOLBAR_VISIBILITY_2"] = "Mostrar somente No Personagem",
-	["CO_TOOLBAR_VISIBILITY_3"] = "Sempre escondido",
 	["CO_TOOLBAR_VISIBILITY_HELP"] = "Configura as condições sob as quais a barra de ferramentas deve ser exibida.|n|nA visibilidade da barra de ferramentas pode ser forçada a ser alternada executando o comando |cnGREEN_FONT_COLOR:/trp3 switch toolbar|r slash ou clicando com o botão direito do mouse no botão do minimapa.",
 	["CO_TOOLTIP"] = "Tooltip",
 	["CO_TOOLTIP_ANCHOR"] = "Ponto âncora",

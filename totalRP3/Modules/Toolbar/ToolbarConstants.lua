@@ -15,6 +15,7 @@ TRP3_ToolbarVisibilityOption = {
 	AlwaysShow = 1,
 	OnlyShowInCharacter = 2,
 	AlwaysHidden = 3,
+	OnlyShowOutOfCombat = 4,
 };
 
 TRP3_ToolbarConstants = {
