@@ -254,7 +254,7 @@ local function onStart()
 	local function shouldShowTargetFrame(config)
 		if ui_TargetFrame:GetAttribute("state-forcehide") == 1 then
 			return false;
-		elseif currentTargetID == nil or (getConfigValue(config) ~= 1 and (getConfigValue(config) ~= 2 or not isPlayerIC()) and (getConfigValue(config) ~= 3 or InCombatLockdown())) then
+		elseif currentTargetID == nil or (getConfigValue(config) ~= 1 and (getConfigValue(config) ~= 2 or not isPlayerIC()) and (getConfigValue(config) ~= 4 or InCombatLockdown())) then
 			return false;
 		elseif currentTargetType == TRP3_Enums.UNIT_TYPE.CHARACTER and (currentTargetID == Globals.player_id or (not isIDIgnored(currentTargetID) and isUnitIDKnown(currentTargetID) and hasProfile(currentTargetID))) then
 			return true;
@@ -372,7 +372,7 @@ local function onStart()
 			listContent = {
 				{loc.CM_DO_NOT_SHOW, 3},
 				{loc.CO_TOOLBAR_VISIBILITY_2, 2},
-				{loc.CO_TOOLBAR_VISIBILITY_3, 3},
+				{loc.CO_TOOLBAR_VISIBILITY_3, 4},
 				{loc.CO_TOOLBAR_VISIBILITY_1, 1}
 			},
 			configKey = CONFIG_TARGET_USE,
