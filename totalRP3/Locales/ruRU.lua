@@ -389,7 +389,6 @@ L = {
 	["CO_TOOLBAR_VISIBILITY"] = "Условия отображения",
 	["CO_TOOLBAR_VISIBILITY_1"] = "Всегда отображать",
 	["CO_TOOLBAR_VISIBILITY_2"] = "Отображать только в роли",
-	["CO_TOOLBAR_VISIBILITY_3"] = "Всегда скрыто",
 	["CO_TOOLTIP"] = "Настройки подсказок",
 	["CO_TOOLTIP_ANCHOR"] = "Точка закрепления",
 	["CO_TOOLTIP_ANCHORED"] = "Закрепленная рамка",

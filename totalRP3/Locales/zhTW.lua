@@ -282,7 +282,6 @@ L = {
 	["CO_TOOLBAR_VISIBILITY"] = "顯示設定",
 	["CO_TOOLBAR_VISIBILITY_1"] = "永遠顯示",
 	["CO_TOOLBAR_VISIBILITY_2"] = "僅在IC狀態時顯示",
-	["CO_TOOLBAR_VISIBILITY_3"] = "永遠隱藏",
 	["CO_TOOLBAR_VISIBILITY_HELP"] = [=[調整工具列會於何種情況下顯示。
 
 你可以使用指令: |cnGREEN_FONT_COLOR:/trp3 switch toolbar|r 或右鍵點擊小地圖按鍵來強制開關工具列。]=],

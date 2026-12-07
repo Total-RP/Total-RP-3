@@ -437,7 +437,7 @@ Statuts possibles:
 	["CO_TOOLBAR_VISIBILITY"] = "Conditions d'affichage",
 	["CO_TOOLBAR_VISIBILITY_1"] = "Toujours afficher",
 	["CO_TOOLBAR_VISIBILITY_2"] = "Afficher seulement en RP",
-	["CO_TOOLBAR_VISIBILITY_3"] = "Toujours cacher",
+	["CO_TOOLBAR_VISIBILITY_3"] = "Afficher seulement hors combat",
 	["CO_TOOLBAR_VISIBILITY_HELP"] = "Configure les conditions d'affichage de la barre d'outils.|n|nLa visibilité de la barre d'outils peut être changée manuellement en utilisant la commande |cff00ff00/trp3 switch toolbar|r ou avec un clic-droit sur le bouton de la minicarte.",
 	["CO_TOOLTIP"] = "Infobulles",
 	["CO_TOOLTIP_ANCHOR"] = "Point d'ancrage",

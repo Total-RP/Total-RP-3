@@ -404,7 +404,6 @@ Möglicher Status:
 	["CO_TOOLBAR_VISIBILITY"] = "Anzeigebedingungen",
 	["CO_TOOLBAR_VISIBILITY_1"] = "Immer anzeigen",
 	["CO_TOOLBAR_VISIBILITY_2"] = "Nur anzeigen wenn IC",
-	["CO_TOOLBAR_VISIBILITY_3"] = "Immer verborgen",
 	["CO_TOOLBAR_VISIBILITY_HELP"] = "Konfiguriert die Konditionen, unter welchen die Toolbar angezeigt werden soll.|n|nDie Sichtbarkeit der Toolbar umzuschalten kann mit dem Befehl|cnGREEN_FONT_COLOR:/trp3 switch toolbar|r oder per Rechtsklick auf den Minimap Knopf erzwungen werden.",
 	["CO_TOOLTIP"] = "Tooltip",
 	["CO_TOOLTIP_ANCHOR"] = "Ankerpunkt",

@@ -6,6 +6,8 @@ TRP3_ToolbarFrameMixin = {};
 function TRP3_ToolbarFrameMixin:Init()
 	TRP3_Addon.RegisterCallback(self, "CONFIGURATION_CHANGED", "OnConfigurationChanged");
 	TRP3_Addon.RegisterCallback(self, "ROLEPLAY_STATUS_CHANGED", "OnRoleplayStatusChanged");
+	TRP3_API.RegisterCallback(TRP3_API.GameEvents, "PLAYER_REGEN_DISABLED", GenerateClosure(self.OnCombatStatusChanged, self));
+	TRP3_API.RegisterCallback(TRP3_API.GameEvents, "PLAYER_REGEN_ENABLED", GenerateClosure(self.OnCombatStatusChanged, self));
 
 	self:LoadPosition();
 	self:UpdateFrameVisibility();
@@ -47,6 +49,14 @@ function TRP3_ToolbarFrameMixin:OnRoleplayStatusChanged()
 
 	if configuredVisibility == TRP3_ToolbarVisibilityOption.OnlyShowInCharacter then
 		self:UpdateFrameVisibility();
+	end
+end
+
+function TRP3_ToolbarFrameMixin:OnCombatStatusChanged()
+	local configuredVisibility = TRP3_API.configuration.getValue(TRP3_ToolbarConfigKeys.Visibility);
+
+	if configuredVisibility == TRP3_ToolbarVisibilityOption.OnlyShowOutOfCombat then
+		C_Timer.After(0, GenerateClosure(self.UpdateFrameVisibility, self));
 	end
 end
 
@@ -150,6 +160,8 @@ function TRP3_ToolbarFrameMixin:UpdateFrameVisibility(forcedVisibility)
 		shouldShow = false;
 	elseif configuredVisibility == TRP3_ToolbarVisibilityOption.OnlyShowInCharacter then
 		shouldShow = AddOn_TotalRP3.Player.GetCurrentUser():IsInCharacter();
+	elseif configuredVisibility == TRP3_ToolbarVisibilityOption.OnlyShowOutOfCombat then
+		shouldShow = not InCombatLockdown();
 	else
 		shouldShow = true;
 	end

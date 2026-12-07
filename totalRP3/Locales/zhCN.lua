@@ -438,7 +438,6 @@ L = {
 	["CO_TOOLBAR_VISIBILITY"] = "显示模式",
 	["CO_TOOLBAR_VISIBILITY_1"] = "一直显示",
 	["CO_TOOLBAR_VISIBILITY_2"] = "扮演时显示",
-	["CO_TOOLBAR_VISIBILITY_3"] = "一直隐藏",
 	["CO_TOOLBAR_VISIBILITY_HELP"] = "设置TRP3工具栏出现的条件。|n|n工具栏的可见模式可以通过使用|cnGREEN_FONT_COLOR:/trp3 switch toolbar|r指令强制调整或右击小地图调整。",
 	["CO_TOOLTIP"] = "工具栏设置",
 	["CO_TOOLTIP_ANCHOR"] = "固定点/锚点",

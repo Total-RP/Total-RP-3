@@ -467,7 +467,6 @@ Posibles estados:
 	["CO_TOOLBAR_VISIBILITY"] = "Condiciones de visibilidad",
 	["CO_TOOLBAR_VISIBILITY_1"] = "Mostrar siempre",
 	["CO_TOOLBAR_VISIBILITY_2"] = "Mostrar solamente en rol",
-	["CO_TOOLBAR_VISIBILITY_3"] = "Ocultar siempre",
 	["CO_TOOLBAR_VISIBILITY_HELP"] = "Configura las condiciones bajo las cuales se mostrará la barra de herramientas.|n|nLa visibilidad de la barra de herramientas puede alternarse de forma forzada ejecutando el comando |cnGREEN_FONT_COLOR:/trp3 switch toolbar|r o haciendo clic derecho en el botón del minimapa.",
 	["CO_TOOLTIP"] = "Herramientas",
 	["CO_TOOLTIP_ANCHOR"] = "Punto de anclaje",
