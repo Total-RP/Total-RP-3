@@ -70,7 +70,7 @@ local FNV1ACache = setmetatable({},	{
 -- Check size
 --*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*
 
-local ALERT_FOR_SIZE = 20;
+local ALERT_FOR_SIZE = 50;
 local cachedPlayerWeight;
 
 local function CalculatePlayerDataWeight()
