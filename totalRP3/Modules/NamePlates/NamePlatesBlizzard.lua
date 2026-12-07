@@ -148,6 +148,11 @@ function TRP3_BlizzardNamePlates:OnModuleInitialize()
 			return TRP3_API.module.status.CONFLICTED, L.NAMEPLATES_MODULE_DISABLED_BY_EXTERNAL;
 		end
 	end
+
+	-- For any additional addon wishing to disable the module, set this global value
+	if TRP3_NAMEPLATES_ADDON then
+		return TRP3_API.module.status.CONFLICTED, L.NAMEPLATES_MODULE_DISABLED_BY_EXTERNAL;
+	end
 end
 
 function TRP3_BlizzardNamePlates:OnModuleEnable()

@@ -35,6 +35,7 @@ globals = {
 	"msp",
 	"SLASH_TOTALRP31",
 	"SLASH_TOTALRP32",
+	"TRP3_NAMEPLATES_ADDON",
 
 	-- AddOn Overrides
 	WIM = {
