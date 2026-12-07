@@ -1,3 +1,15 @@
+# Changelog version 3.5.7
+
+## Added
+
+- Added 97 icons and 61 musics from patch 12.1.7.
+- Added nameplate customization for battle pets with nameplates, which may only be the mechanical chicken in Forever.
+
+## Fixed
+
+- Added safety check for nameplate truncation to prevent Lua errors.
+- Fixed glance icons not being received properly from other RP addons. Cached profiles will still display missing icons until a new version is received.
+
 # Changelog version 3.5.6
 
 ## Changed
