@@ -421,17 +421,22 @@ function TooltipBuilder:AddSpace()
 end
 
 function TooltipBuilder:AddIcon(icon, textureInfoTable)
-	if TRP3_ClientFeatures.OldTooltipAPI then
-		-- In Classic, AddTexture won't work on the first line of the tooltip,
-		-- which is also coincidentally the only line that we actually care
-		-- to stick icons on currently.
-		--
-		-- Fall back to a legacy |T string prefix approach for this case. Note
-		-- that we can't use the size values in the options table either, as
-		-- for some reason they aren't equivalent.
-
+	if TRP3_ClientFeatures.OldTooltipAPI or self.tooltip.trp3UseInlineIcons then
 		if TRP3_IconUtil.IsValidIcon(icon) then
-			local iconMarkup = TRP3_MarkupUtil.GenerateIconMarkup(icon, { size = 24 });
+			-- Classic cannot attach native textures to the first line and needs a smaller inline icon.
+			local iconMarkupOptions = { size = 24 };
+
+			if not TRP3_ClientFeatures.OldTooltipAPI then
+				textureInfoTable = textureInfoTable or {};
+				iconMarkupOptions = { width = textureInfoTable.width, height = textureInfoTable.height };
+			end
+
+			local iconMarkup = TRP3_MarkupUtil.GenerateIconMarkup(icon, iconMarkupOptions);
+
+			if not TRP3_ClientFeatures.OldTooltipAPI and textureInfoTable.margin and textureInfoTable.margin.right then
+				iconMarkup = iconMarkup .. TRP3_MarkupUtil.GenerateSpacerMarkup({ width = textureInfoTable.margin.right, height = 1 });
+			end
+
 			local line = self.tooltip:NumLines();
 			local leftFontString = TRP3_TooltipUtil.GetLineFontStrings(self.tooltip, line);
 			local leftText = leftFontString:GetText();

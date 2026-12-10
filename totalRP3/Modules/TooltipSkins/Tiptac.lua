@@ -33,6 +33,10 @@ TRP3_API.module.registerModule({
 			-- Go through each tooltips from our table
 			for _, tooltip in pairs(TOOLTIPS) do
 				if _G[tooltip] then -- We check that the tooltip exists and then add it to TipTac
+					if tooltip == "TRP3_CharacterTooltip" or tooltip == "TRP3_CompanionTooltip" then
+						-- TipTac's native texture layout can leave profile icons invisible.
+						_G[tooltip].trp3UseInlineIcons = true;
+					end
 					TipTac:AddModifiedTip(_G[tooltip]);
 				end
 			end
