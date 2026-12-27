@@ -1418,6 +1418,9 @@ local function getFadeTime()
 	return (getAnchoredPosition() == "ANCHOR_CURSOR" or not fadeOutEnabled()) and 0.05 or 0.5;
 end
 
+-- Forward declaration: defined further below, but already needed by onUpdate.
+local GetCurrentTooltipUnit;
+
 local function onUpdate(self, elapsed)
 	self.TimeSinceLastUpdate = self.TimeSinceLastUpdate + elapsed;
 
@@ -1428,7 +1431,22 @@ local function onUpdate(self, elapsed)
 	if (self.TimeSinceLastUpdate > getFadeTime()) then
 		self.TimeSinceLastUpdate = 0;
 		if self.target and self.targetType and not self.isFading then
-			if self.target ~= getUnitID(self.targetType) or not getUnitID(self.targetType) then
+			local currentID = getUnitID(self.targetType);
+			local shouldHide = self.target ~= currentID or not currentID;
+
+			if not shouldHide then
+				-- Unit frame tokens (eg. "player", "target") always resolve
+				-- to the same unit, even after the cursor leaves the frame.
+				-- Also compare against the unit actually under the cursor so
+				-- the tooltip does not linger once the mouse leaves a unit frame.
+				local currentToken = GetCurrentTooltipUnit();
+
+				if currentToken == nil or (currentToken ~= "none" and getUnitID(currentToken) ~= self.target) then
+					shouldHide = true;
+				end
+			end
+
+			if shouldHide then
 				local healthBar = GetCharacterHealthBar();
 
 				if healthBar then
@@ -1499,7 +1517,7 @@ local function GetTooltipUnitToken(tooltip)
 	end
 end
 
-local function GetCurrentTooltipUnit()
+GetCurrentTooltipUnit = function()
 	local unitToken;
 
 	if GameTooltip:IsShown() then
